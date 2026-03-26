@@ -1,0 +1,57 @@
+## .NET / C#
+
+# Build outputs
+bin/
+obj/
+*.user
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+*.lock.json
+!package-lock.json
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# IDE / editors
+.vscode/
+.idea/
+*.DotSettings.user
+
+# OS files
+.DS_Store
+Thumbs.db
+*~
+
+# Logs
+*.log
+logs/
+
+# ========================
+# SECRETS - NUNCA VERSIONAR
+# ========================
+
+# appsettings de desenvolvimento (contém credenciais reais)
+**/appsettings.Development.json
+**/appsettings.Local.json
+
+# .NET User Secrets override file
+**/secrets.json
+
+# Variáveis de ambiente locais
+.env
+.env.local
+.env.*.local
+
+# Relatórios de cobertura de testes
+coverage/
+TestResults/

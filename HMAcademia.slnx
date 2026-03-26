@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HMAcademia.API/HMAcademia.API.csproj" />
+  <Project Path="HMAcademia.Application/HMAcademia.Application.csproj" />
+  <Project Path="HMAcademia.Domain/HMAcademia.Domain.csproj" />
+  <Project Path="HMAcademia.Infrastructure/HMAcademia.Infrastructure.csproj" />
+</Solution>
